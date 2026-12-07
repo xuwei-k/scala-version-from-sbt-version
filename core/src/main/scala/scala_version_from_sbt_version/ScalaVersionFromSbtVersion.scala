@@ -1,7 +1,6 @@
 package scala_version_from_sbt_version
 
 import lmcoursier.internal.shaded.coursier
-import scala_version_from_sbt_version.ScalaVersionFromSbtVersionCompat._
 
 object ScalaVersionFromSbtVersion {
 
@@ -21,7 +20,7 @@ object ScalaVersionFromSbtVersion {
           "sbt"
         ),
       ),
-      VersionConstraint(sbtVersion)
+      coursier.version.VersionConstraint(sbtVersion)
     )
     if (sbtVersion.startsWith("2")) {
       reverseDependencyVersion(
