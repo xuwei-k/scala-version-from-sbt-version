@@ -1,7 +1,7 @@
 import sbtrelease.ReleasePlugin.autoImport.ReleaseTransformations._
 import scala_version_from_sbt_version.ScalaVersionFromSbtVersion
 
-val sbt1 = "org.scala-sbt" % "sbt" % "1.13.1"
+val sbt1 = "org.scala-sbt" % "sbt" % "1.13.2"
 val sbt2 = "2.0.12" // scala-steward:off
 
 val scala2 = ScalaVersionFromSbtVersion(sbt1.revision)
